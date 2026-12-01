@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>JLN Capital · Posts</title><link>https://jln-capital.github.io/jln-capital-media/</link><description>JLN Capital posts</description><language>en</language><atom:link href="https://jln-capital.github.io/jln-capital-media/posts.xml" rel="self" type="application/rss+xml"/>
-<item><title>Note 14</title><link></link><guid isPermaLink="false">jln-note-14-20261126172201</guid><pubDate>Thu, 26 Nov 2026 17:22:01 +0000</pubDate><description><![CDATA[Notes No. 14
+<item><title>Note 15</title><link></link><guid isPermaLink="false">jln-note-15-20261201172703</guid><pubDate>Tue, 01 Dec 2026 17:27:03 +0000</pubDate><description><![CDATA[Notes No. 15
 
-Four ways a backtest can mislead: Survivorship: testing only on assets that still exist today Look-ahead: using data that was not yet known at the time Data snooping: trying many rules and keeping the best one Costs: leaving out spreads, commissions and slippage
+Blue chip: The shares of a large, well-established company with a long record of stable earnings. The term comes from poker, where the blue chips traditionally carry the highest value. In financial use since the late nineteenth century.
 
-A backtest replays rules on past prices, and small errors in how it is built can make a weak system look strong. Survivorship bias comes from testing only on assets that survived, leaving out those that were delisted or failed. Look-ahead bias appears when a rule uses information that was only available later, such as revised data or the closing price of the same bar. Data snooping is the result of testing many variations and reporting only the best, which tends to fit noise. Ignoring trading costs inflates every result, most of all for systems that trade often.
+A blue chip is the stock of a large, established company known for the quality and reliability of its business and earnings. The name is borrowed from poker, where chips of different colours stand for different values and blue has traditionally been the most valuable. Dictionaries record the stock-market sense from the late nineteenth century. The label describes the size and standing of a company, not the future return of its shares.
 
 Notes from my trading. Not investment advice.
 
-#algotrading #quantitativetrading #riskmanagement #tradingstrategy #trading]]></description><enclosure url="https://jln-capital.github.io/jln-capital-media/notes/014.jpg?v=20261126172201" type="image/jpeg" length="122462"/><media:content url="https://jln-capital.github.io/jln-capital-media/notes/014.jpg?v=20261126172201" medium="image" type="image/jpeg"/></item>
+#algotrading #quantitativetrading #riskmanagement #tradingstrategy #trading]]></description><enclosure url="https://jln-capital.github.io/jln-capital-media/notes/015.jpg?v=20261201172703" type="image/jpeg" length="114147"/><media:content url="https://jln-capital.github.io/jln-capital-media/notes/015.jpg?v=20261201172703" medium="image" type="image/jpeg"/></item>
 </channel></rss>

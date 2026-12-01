@@ -947,5 +947,29 @@
     "https://am.vontobel.com/insights/backtesting-gone-wrong"
    ]
   }
+ },
+ {
+  "no": 15,
+  "date": "2026-12-01",
+  "format": "definition",
+  "headline": "Blue chip: The shares of a large, well-established company with a long record of stable earnings. The term comes from poker, where the blue chips traditionally carry the highest value. In financial use since the late nineteenth century.",
+  "topic": "word origins / blue chip",
+  "sources": [
+   "https://www.merriam-webster.com/dictionary/blue%20chip",
+   "https://barrypopik.com/blog/blue_chip"
+  ],
+  "note": {
+   "format": "definition",
+   "term": "Blue chip",
+   "kind": "Noun · Markets",
+   "text": "The shares of a large, well-established company with a long record of stable earnings. The term comes from poker, where the blue chips traditionally carry the highest value.",
+   "line2": "In financial use since the late nineteenth century.",
+   "caption": "A blue chip is the stock of a large, established company known for the quality and reliability of its business and earnings. The name is borrowed from poker, where chips of different colours stand for different values and blue has traditionally been the most valuable. Dictionaries record the stock-market sense from the late nineteenth century. The label describes the size and standing of a company, not the future return of its shares.",
+   "topic": "word origins / blue chip",
+   "sources": [
+    "https://www.merriam-webster.com/dictionary/blue%20chip",
+    "https://barrypopik.com/blog/blue_chip"
+   ]
+  }
  }
 ]
