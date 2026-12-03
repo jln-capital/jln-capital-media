@@ -971,5 +971,29 @@
     "https://barrypopik.com/blog/blue_chip"
    ]
   }
+ },
+ {
+  "no": 16,
+  "date": "2026-12-03",
+  "format": "number",
+  "headline": "Loss aversion: ≈2×. In experiments, a loss weighs about twice as much as a gain of the same size. A trade's outcome is felt unevenly. Its expectancy is not.",
+  "topic": "behaviour and psychology / loss aversion",
+  "sources": [
+   "https://psych.fullerton.edu/mbirnbaum/psych466/articles/Tversky_Kahneman_JRU_92.pdf",
+   "https://dlab.sauder.ubc.ca/sjdm/journal/22/220414/jdm220414.html"
+  ],
+  "note": {
+   "format": "number",
+   "label": "Loss aversion",
+   "number": "≈2×",
+   "line1": "In experiments, a loss weighs about twice as much as a gain of the same size.",
+   "line2": "A trade's outcome is felt unevenly. Its expectancy is not.",
+   "caption": "Decision research finds that most people turn down a 50-50 bet unless the possible gain is roughly twice the possible loss. Estimates of this loss aversion coefficient cluster around 2. In trading the same asymmetry is often linked to the urge to close winners early and to hold losers in the hope of getting back to even. Expectancy is indifferent to how a result feels: a loss and a gain of equal size cancel exactly.",
+   "topic": "behaviour and psychology / loss aversion",
+   "sources": [
+    "https://psych.fullerton.edu/mbirnbaum/psych466/articles/Tversky_Kahneman_JRU_92.pdf",
+    "https://dlab.sauder.ubc.ca/sjdm/journal/22/220414/jdm220414.html"
+   ]
+  }
  }
 ]
