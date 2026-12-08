@@ -995,5 +995,27 @@
     "https://dlab.sauder.ubc.ca/sjdm/journal/22/220414/jdm220414.html"
    ]
   }
+ },
+ {
+  "no": 17,
+  "date": "2026-12-08",
+  "format": "statement",
+  "headline": "Buy at the ask, sell straight back at the bid, and the trade has lost the spread before the price moves. That cost comes out of any edge.",
+  "topic": "how markets work / bid-ask spread",
+  "sources": [
+   "https://moneysmart.gov.au/glossary/bid-ask-spread",
+   "https://www.chase.com/personal/investments/learning-and-insights/article/bid-ask-spread-insights-for-investors"
+  ],
+  "note": {
+   "format": "statement",
+   "line1": "Buy at the ask, sell straight back at the bid, and the trade has lost the spread before the price moves.",
+   "line2": "That cost comes out of any edge.",
+   "caption": "The ask is the lowest price a seller will accept and the bid is the highest price a buyer will pay. A market buy fills at the ask and a market sell fills at the bid, so a position opened and closed at once loses the difference between them, before fees and before any change in price. A share quoted 25.00 bid and 25.02 ask gives up 2 cents per share on such a round trip. That gap is part of the cost of every trade that crosses it, and it has to be covered by the trade's edge before anything is earned.",
+   "topic": "how markets work / bid-ask spread",
+   "sources": [
+    "https://moneysmart.gov.au/glossary/bid-ask-spread",
+    "https://www.chase.com/personal/investments/learning-and-insights/article/bid-ask-spread-insights-for-investors"
+   ]
+  }
  }
 ]

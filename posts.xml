@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>JLN Capital · Posts</title><link>https://jln-capital.github.io/jln-capital-media/</link><description>JLN Capital posts</description><language>en</language><atom:link href="https://jln-capital.github.io/jln-capital-media/posts.xml" rel="self" type="application/rss+xml"/>
-<item><title>Note 16</title><link></link><guid isPermaLink="false">jln-note-16-20261203172200</guid><pubDate>Thu, 03 Dec 2026 17:22:00 +0000</pubDate><description><![CDATA[Notes No. 16
+<item><title>Note 17</title><link></link><guid isPermaLink="false">jln-note-17-20261208172656</guid><pubDate>Tue, 08 Dec 2026 17:26:56 +0000</pubDate><description><![CDATA[Notes No. 17
 
-Loss aversion: ≈2×. In experiments, a loss weighs about twice as much as a gain of the same size. A trade's outcome is felt unevenly. Its expectancy is not.
+Buy at the ask, sell straight back at the bid, and the trade has lost the spread before the price moves. That cost comes out of any edge.
 
-Decision research finds that most people turn down a 50-50 bet unless the possible gain is roughly twice the possible loss. Estimates of this loss aversion coefficient cluster around 2. In trading the same asymmetry is often linked to the urge to close winners early and to hold losers in the hope of getting back to even. Expectancy is indifferent to how a result feels: a loss and a gain of equal size cancel exactly.
+The ask is the lowest price a seller will accept and the bid is the highest price a buyer will pay. A market buy fills at the ask and a market sell fills at the bid, so a position opened and closed at once loses the difference between them, before fees and before any change in price. A share quoted 25.00 bid and 25.02 ask gives up 2 cents per share on such a round trip. That gap is part of the cost of every trade that crosses it, and it has to be covered by the trade's edge before anything is earned.
 
 Notes from my trading. Not investment advice.
 
-#algotrading #quantitativetrading #riskmanagement #tradingstrategy #trading]]></description><enclosure url="https://jln-capital.github.io/jln-capital-media/notes/016.jpg?v=20261203172200" type="image/jpeg" length="82931"/><media:content url="https://jln-capital.github.io/jln-capital-media/notes/016.jpg?v=20261203172200" medium="image" type="image/jpeg"/></item>
+#algotrading #quantitativetrading #riskmanagement #tradingstrategy #trading]]></description><enclosure url="https://jln-capital.github.io/jln-capital-media/notes/017.jpg?v=20261208172656" type="image/jpeg" length="85374"/><media:content url="https://jln-capital.github.io/jln-capital-media/notes/017.jpg?v=20261208172656" medium="image" type="image/jpeg"/></item>
 </channel></rss>
