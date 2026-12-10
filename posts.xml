@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>JLN Capital · Posts</title><link>https://jln-capital.github.io/jln-capital-media/</link><description>JLN Capital posts</description><language>en</language><atom:link href="https://jln-capital.github.io/jln-capital-media/posts.xml" rel="self" type="application/rss+xml"/>
-<item><title>Note 17</title><link></link><guid isPermaLink="false">jln-note-17-20261208172656</guid><pubDate>Tue, 08 Dec 2026 17:26:56 +0000</pubDate><description><![CDATA[Notes No. 17
+<item><title>Note 18</title><link></link><guid isPermaLink="false">jln-note-18-20261210172654</guid><pubDate>Thu, 10 Dec 2026 17:26:54 +0000</pubDate><description><![CDATA[Notes No. 18
 
-Buy at the ask, sell straight back at the bid, and the trade has lost the spread before the price moves. That cost comes out of any edge.
+Classic papers · Sharpe, 1966. In 1966 William Sharpe proposed a way to compare the performance of funds: the average return in excess of a riskless rate, divided by the standard deviation of that excess return.
 
-The ask is the lowest price a seller will accept and the bid is the highest price a buyer will pay. A market buy fills at the ask and a market sell fills at the bid, so a position opened and closed at once loses the difference between them, before fees and before any change in price. A share quoted 25.00 bid and 25.02 ask gives up 2 cents per share on such a round trip. That gap is part of the cost of every trade that crosses it, and it has to be covered by the trade's edge before anything is earned.
+William F. Sharpe introduced the measure in Mutual Fund Performance, published in the Journal of Business in January 1966, under the name reward-to-variability ratio. It divides the average return in excess of a riskless rate by the standard deviation of that excess return. Two return streams with the same average can have very different ratios when one is far more volatile than the other. Sharpe revisited the measure in The Sharpe Ratio, Journal of Portfolio Management, 1994, where the benchmark is no longer limited to a riskless asset.
 
 Notes from my trading. Not investment advice.
 
-#algotrading #quantitativetrading #riskmanagement #tradingstrategy #trading]]></description><enclosure url="https://jln-capital.github.io/jln-capital-media/notes/017.jpg?v=20261208172656" type="image/jpeg" length="85374"/><media:content url="https://jln-capital.github.io/jln-capital-media/notes/017.jpg?v=20261208172656" medium="image" type="image/jpeg"/></item>
+#algotrading #quantitativetrading #riskmanagement #tradingstrategy #trading]]></description><enclosure url="https://jln-capital.github.io/jln-capital-media/notes/018.jpg?v=20261210172654" type="image/jpeg" length="133273"/><media:content url="https://jln-capital.github.io/jln-capital-media/notes/018.jpg?v=20261210172654" medium="image" type="image/jpeg"/></item>
 </channel></rss>

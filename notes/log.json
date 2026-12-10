@@ -1017,5 +1017,30 @@
     "https://www.chase.com/personal/investments/learning-and-insights/article/bid-ask-spread-insights-for-investors"
    ]
   }
+ },
+ {
+  "no": 18,
+  "date": "2026-12-10",
+  "format": "long",
+  "headline": "Classic papers · Sharpe, 1966. In 1966 William Sharpe proposed a way to compare the performance of funds: the average return in excess of a riskless rate, divided by the standard deviation of that excess return.",
+  "topic": "classic papers / Sharpe ratio",
+  "sources": [
+   "https://web.stanford.edu/~wfsharpe/art/sr/sr.htm",
+   "https://www.wikiwand.com/en/articles/Sharpe_ratio"
+  ],
+  "note": {
+   "format": "long",
+   "label": "Classic papers · Sharpe, 1966",
+   "paragraphs": [
+    "In 1966 William Sharpe proposed a way to compare the performance of funds: the average return in excess of a riskless rate, divided by the standard deviation of that excess return.",
+    "He called it the reward-to-variability ratio. Known today as the Sharpe ratio, it measures return per unit of variability, not return alone."
+   ],
+   "caption": "William F. Sharpe introduced the measure in Mutual Fund Performance, published in the Journal of Business in January 1966, under the name reward-to-variability ratio. It divides the average return in excess of a riskless rate by the standard deviation of that excess return. Two return streams with the same average can have very different ratios when one is far more volatile than the other. Sharpe revisited the measure in The Sharpe Ratio, Journal of Portfolio Management, 1994, where the benchmark is no longer limited to a riskless asset.",
+   "topic": "classic papers / Sharpe ratio",
+   "sources": [
+    "https://web.stanford.edu/~wfsharpe/art/sr/sr.htm",
+    "https://www.wikiwand.com/en/articles/Sharpe_ratio"
+   ]
+  }
  }
 ]
