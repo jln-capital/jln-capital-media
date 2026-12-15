@@ -1042,5 +1042,29 @@
     "https://www.wikiwand.com/en/articles/Sharpe_ratio"
    ]
   }
+ },
+ {
+  "no": 19,
+  "date": "2026-12-15",
+  "format": "myth",
+  "headline": "Myth: Daily market returns follow the bell-shaped normal curve. Fact: Large daily moves happen far more often than a normal distribution predicts. The tails are fat.",
+  "topic": "probability and statistics / fat tails",
+  "sources": [
+   "https://rpc.cfainstitute.org/blogs/enterprising-investor/2012/fact-file-sp-500s-sigma-events",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC2793428",
+   "https://blog.iese.edu/jestrada/files/2012/06/DSRSSM.pdf"
+  ],
+  "note": {
+   "format": "myth",
+   "myth": "Daily market returns follow the bell-shaped normal curve.",
+   "fact": "Large daily moves happen far more often than a normal distribution predicts. The tails are fat.",
+   "caption": "Under a normal distribution, a daily move of five standard deviations or more from the mean should occur about once in 1.7 million trading days, or roughly once in 7,000 years. In the S&P 500 from 1950 to mid-2012, days of that size came at an average of about 0.68 a year, with many of them in 1987 and 2008. Studies of stock prices across different markets find the same pattern: extreme price moves occur far more often than the normal curve allows. Risk estimates built on that curve understate how often the worst days arrive.",
+   "topic": "probability and statistics / fat tails",
+   "sources": [
+    "https://rpc.cfainstitute.org/blogs/enterprising-investor/2012/fact-file-sp-500s-sigma-events",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2793428",
+    "https://blog.iese.edu/jestrada/files/2012/06/DSRSSM.pdf"
+   ]
+  }
  }
 ]
