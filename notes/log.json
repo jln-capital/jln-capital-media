@@ -1066,5 +1066,31 @@
     "https://blog.iese.edu/jestrada/files/2012/06/DSRSSM.pdf"
    ]
   }
+ },
+ {
+  "no": 20,
+  "date": "2026-12-17",
+  "format": "history",
+  "headline": "6 May 2010: −5%. Major US equity indices fell more than 5% in a matter of minutes, then rebounded almost as quickly. The day is remembered as the flash crash.",
+  "topic": "market history / 2010 flash crash",
+  "sources": [
+   "https://www.sec.gov/files/marketevents-report.pdf",
+   "https://libertystreeteconomics.newyorkfed.org/2012/05/the-flash-crash-two-years-on",
+   "https://www.cftc.gov/MarketReports/StaffReportonMay6MarketEvents/staffreport050610marketevents.html"
+  ],
+  "note": {
+   "format": "history",
+   "date": "6 May 2010",
+   "number": "−5%",
+   "text": "Major US equity indices fell more than 5% in a matter of minutes, then rebounded almost as quickly.",
+   "line2": "The day is remembered as the flash crash.",
+   "caption": "On the afternoon of 6 May 2010, major US stock index futures and equity indices, already down more than 4% on the day, fell a further 5–6% in a matter of minutes before rebounding almost as quickly. The joint SEC and CFTC staff report traced the start of the decline to an unusually large automated sell order in the S&P 500 E-mini futures contract. The episode, which unfolded in well under an hour, is now known as the flash crash. Sources: SEC and CFTC staff report, September 2010; Federal Reserve Bank of New York, Liberty Street Economics, 2012.",
+   "topic": "market history / 2010 flash crash",
+   "sources": [
+    "https://www.sec.gov/files/marketevents-report.pdf",
+    "https://libertystreeteconomics.newyorkfed.org/2012/05/the-flash-crash-two-years-on",
+    "https://www.cftc.gov/MarketReports/StaffReportonMay6MarketEvents/staffreport050610marketevents.html"
+   ]
+  }
  }
 ]
