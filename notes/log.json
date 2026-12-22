@@ -1092,5 +1092,44 @@
     "https://www.cftc.gov/MarketReports/StaffReportonMay6MarketEvents/staffreport050610marketevents.html"
    ]
   }
+ },
+ {
+  "no": 21,
+  "date": "2026-12-22",
+  "format": "comparison",
+  "headline": "Rule-based / Discretionary. A trading rule fixed in advance can be tested on historical market data.",
+  "topic": "systematic trading philosophy / rules versus discretion",
+  "sources": [
+   "https://www.cmegroup.com/education/courses/trade-and-risk-management/system-based-vs-discretionary-trading",
+   "https://open-exam-prep.com/study-guides/cmt-level1/systematic-backtesting-rs/objective-rules-benchmarking",
+   "https://www.topstep.com/blog/systematic-vs-discretionary-trading"
+  ],
+  "note": {
+   "format": "comparison",
+   "left": {
+    "head": "Rule-based",
+    "items": [
+     "Rules fixed in advance",
+     "Same signal, same action",
+     "Testable on past data"
+    ]
+   },
+   "right": {
+    "head": "Discretionary",
+    "items": [
+     "Judgment in the moment",
+     "Same setup may differ",
+     "Weighs changing context"
+    ]
+   },
+   "line1": "A trading rule fixed in advance can be tested on historical market data.",
+   "caption": "A rule-based trading system acts in a fixed way each time its signal appears, so each decision is defined before the trade is taken. Because the rules are explicit, they can be run over historical data to see how they would have behaved, although an over-fitted backtest can still mislead. A discretionary trader applies the same principles through judgment, weighing the context of each situation, so two similar setups may be handled differently. The two approaches trade consistency and testability against flexibility.",
+   "topic": "systematic trading philosophy / rules versus discretion",
+   "sources": [
+    "https://www.cmegroup.com/education/courses/trade-and-risk-management/system-based-vs-discretionary-trading",
+    "https://open-exam-prep.com/study-guides/cmt-level1/systematic-backtesting-rs/objective-rules-benchmarking",
+    "https://www.topstep.com/blog/systematic-vs-discretionary-trading"
+   ]
+  }
  }
 ]
