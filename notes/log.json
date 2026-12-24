@@ -1131,5 +1131,30 @@
     "https://www.topstep.com/blog/systematic-vs-discretionary-trading"
    ]
   }
+ },
+ {
+  "no": 22,
+  "date": "2026-12-24",
+  "format": "question",
+  "headline": "After its peak of 3 September 1929, how long did the Dow Jones Industrial Average take to close above that level again?",
+  "topic": "long-run data / drawdown duration of the Dow after 1929",
+  "sources": [
+   "https://www.pbs.org/wgbh/americanexperience/features/crash-selected-wall-street-chronology/",
+   "https://time.com/3207128/stock-market-high-1929/",
+   "https://www.fool.com/investing/general/2013/11/23/the-day-wall-street-finally-put-the-great-depressi.aspx",
+   "https://www.benzinga.com/general/education/21/11/24250394/this-day-in-market-history-dow-completes-25-year-great-depression-recovery"
+  ],
+  "note": {
+   "format": "question",
+   "question": "After its peak of 3 September 1929, how long did the Dow Jones Industrial Average take to close above that level again?",
+   "caption": "About 25 years. The Dow Jones Industrial Average closed at a record 381.17 on 3 September 1929 and did not close above that level again until 23 November 1954. The index measures prices only, so the figure leaves out the dividends paid over those years. The case shows that the depth of a decline and the time needed to recover from it are two different measures of risk. Index: Dow Jones Industrial Average, 1929-1954. Sources: PBS American Experience, Time, The Motley Fool.",
+   "topic": "long-run data / drawdown duration of the Dow after 1929",
+   "sources": [
+    "https://www.pbs.org/wgbh/americanexperience/features/crash-selected-wall-street-chronology/",
+    "https://time.com/3207128/stock-market-high-1929/",
+    "https://www.fool.com/investing/general/2013/11/23/the-day-wall-street-finally-put-the-great-depressi.aspx",
+    "https://www.benzinga.com/general/education/21/11/24250394/this-day-in-market-history-dow-completes-25-year-great-depression-recovery"
+   ]
+  }
  }
 ]
