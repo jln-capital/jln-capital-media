@@ -1156,5 +1156,31 @@
     "https://www.benzinga.com/general/education/21/11/24250394/this-day-in-market-history-dow-completes-25-year-great-depression-recovery"
    ]
   }
+ },
+ {
+  "no": 23,
+  "date": "2026-12-29",
+  "format": "formula",
+  "headline": "Kelly fraction: f* = p − q / b. The growth-optimal share of capital on a trade won with probability p at b to 1. Here q = 1 − p. At p = 0.55 and b = 1, f* = 0.10.",
+  "topic": "mathematics of returns / Kelly fraction",
+  "sources": [
+   "https://www.stat.berkeley.edu/~aldous/157/Papers/Good_Bad_Kelly.pdf",
+   "https://crypto.stanford.edu/~blynn/pr/kelly.html",
+   "https://en.wikipedia.org/wiki/Kelly_criterion"
+  ],
+  "note": {
+   "format": "formula",
+   "label": "Kelly fraction",
+   "formula": "f* = p − q / b",
+   "line1": "The growth-optimal share of capital on a trade won with probability p at b to 1.",
+   "line2": "Here q = 1 − p. At p = 0.55 and b = 1, f* = 0.10.",
+   "caption": "For a trade repeated many times with a fixed edge, one fraction of capital maximises the long-run growth rate. If the trade wins with probability p, gains b for every 1 risked and otherwise loses the stake, that fraction is p − q/b, the edge divided by the odds. With an even payoff (b = 1) and a 55% win rate it is 0.55 − 0.45 = 0.10. The formula assumes p and b are known exactly; in markets they are only estimates, and staking more than the optimal fraction deepens drawdowns without adding growth.",
+   "topic": "mathematics of returns / Kelly fraction",
+   "sources": [
+    "https://www.stat.berkeley.edu/~aldous/157/Papers/Good_Bad_Kelly.pdf",
+    "https://crypto.stanford.edu/~blynn/pr/kelly.html",
+    "https://en.wikipedia.org/wiki/Kelly_criterion"
+   ]
+  }
  }
 ]

@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>JLN Capital · Posts</title><link>https://jln-capital.github.io/jln-capital-media/</link><description>JLN Capital posts</description><language>en</language><atom:link href="https://jln-capital.github.io/jln-capital-media/posts.xml" rel="self" type="application/rss+xml"/>
-<item><title>Note 22</title><link></link><guid isPermaLink="false">jln-note-22-20261224172628</guid><pubDate>Thu, 24 Dec 2026 17:26:28 +0000</pubDate><description><![CDATA[Notes No. 22
+<item><title>Note 23</title><link></link><guid isPermaLink="false">jln-note-23-20261229172205</guid><pubDate>Tue, 29 Dec 2026 17:22:05 +0000</pubDate><description><![CDATA[Notes No. 23
 
-After its peak of 3 September 1929, how long did the Dow Jones Industrial Average take to close above that level again?
+Kelly fraction: f* = p − q / b. The growth-optimal share of capital on a trade won with probability p at b to 1. Here q = 1 − p. At p = 0.55 and b = 1, f* = 0.10.
 
-About 25 years. The Dow Jones Industrial Average closed at a record 381.17 on 3 September 1929 and did not close above that level again until 23 November 1954. The index measures prices only, so the figure leaves out the dividends paid over those years. The case shows that the depth of a decline and the time needed to recover from it are two different measures of risk. Index: Dow Jones Industrial Average, 1929-1954. Sources: PBS American Experience, Time, The Motley Fool.
+For a trade repeated many times with a fixed edge, one fraction of capital maximises the long-run growth rate. If the trade wins with probability p, gains b for every 1 risked and otherwise loses the stake, that fraction is p − q/b, the edge divided by the odds. With an even payoff (b = 1) and a 55% win rate it is 0.55 − 0.45 = 0.10. The formula assumes p and b are known exactly; in markets they are only estimates, and staking more than the optimal fraction deepens drawdowns without adding growth.
 
 Notes from my trading. Not investment advice.
 
-#algotrading #quantitativetrading #riskmanagement #tradingstrategy #trading]]></description><enclosure url="https://jln-capital.github.io/jln-capital-media/notes/022.jpg?v=20261224172628" type="image/jpeg" length="89511"/><media:content url="https://jln-capital.github.io/jln-capital-media/notes/022.jpg?v=20261224172628" medium="image" type="image/jpeg"/></item>
+#algotrading #quantitativetrading #riskmanagement #tradingstrategy #trading]]></description><enclosure url="https://jln-capital.github.io/jln-capital-media/notes/023.jpg?v=20261229172205" type="image/jpeg" length="64863"/><media:content url="https://jln-capital.github.io/jln-capital-media/notes/023.jpg?v=20261229172205" medium="image" type="image/jpeg"/></item>
 </channel></rss>
