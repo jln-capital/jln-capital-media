@@ -1182,5 +1182,45 @@
     "https://en.wikipedia.org/wiki/Kelly_criterion"
    ]
   }
+ },
+ {
+  "no": 24,
+  "date": "2026-12-31",
+  "format": "arithmetic",
+  "headline": "A 10% move in the price became a 50% loss of capital. Leverage multiplies a price move, up or down, before costs.",
+  "topic": "risk and position sizing / leverage arithmetic",
+  "sources": [
+   "https://www.investor.gov/additional-resources/news-alerts/alerts-bulletins/investor-bulletin-understanding-margin-accounts",
+   "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/leveraged-investing-strategies-know-risks-using-these-advanced-investment-tools"
+  ],
+  "note": {
+   "format": "arithmetic",
+   "steps": [
+    [
+     "Own capital",
+     "1,000"
+    ],
+    [
+     "Position at 5× leverage",
+     "5,000"
+    ],
+    [
+     "Price falls 10%",
+     "−500"
+    ]
+   ],
+   "result": [
+    "Own capital left",
+    "500"
+   ],
+   "line1": "A 10% move in the price became a 50% loss of capital.",
+   "line2": "Leverage multiplies a price move, up or down, before costs.",
+   "caption": "Leverage controls a position larger than the capital behind it, so every price move lands on that capital multiplied. With 1,000 of own capital at 5× leverage, the position is 5,000, and a 10% fall in its price costs 500, half of the capital. The same 10% rise would have added 500. At 5×, a 20% fall erases the whole capital, and interest and fees on the borrowed part make the result worse still.",
+   "topic": "risk and position sizing / leverage arithmetic",
+   "sources": [
+    "https://www.investor.gov/additional-resources/news-alerts/alerts-bulletins/investor-bulletin-understanding-margin-accounts",
+    "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/leveraged-investing-strategies-know-risks-using-these-advanced-investment-tools"
+   ]
+  }
  }
 ]

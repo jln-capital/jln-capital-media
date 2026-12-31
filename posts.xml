@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>JLN Capital · Posts</title><link>https://jln-capital.github.io/jln-capital-media/</link><description>JLN Capital posts</description><language>en</language><atom:link href="https://jln-capital.github.io/jln-capital-media/posts.xml" rel="self" type="application/rss+xml"/>
-<item><title>Note 23</title><link></link><guid isPermaLink="false">jln-note-23-20261229172205</guid><pubDate>Tue, 29 Dec 2026 17:22:05 +0000</pubDate><description><![CDATA[Notes No. 23
+<item><title>Note 24</title><link></link><guid isPermaLink="false">jln-note-24-20261231172243</guid><pubDate>Thu, 31 Dec 2026 17:22:43 +0000</pubDate><description><![CDATA[Notes No. 24
 
-Kelly fraction: f* = p − q / b. The growth-optimal share of capital on a trade won with probability p at b to 1. Here q = 1 − p. At p = 0.55 and b = 1, f* = 0.10.
+A 10% move in the price became a 50% loss of capital. Leverage multiplies a price move, up or down, before costs.
 
-For a trade repeated many times with a fixed edge, one fraction of capital maximises the long-run growth rate. If the trade wins with probability p, gains b for every 1 risked and otherwise loses the stake, that fraction is p − q/b, the edge divided by the odds. With an even payoff (b = 1) and a 55% win rate it is 0.55 − 0.45 = 0.10. The formula assumes p and b are known exactly; in markets they are only estimates, and staking more than the optimal fraction deepens drawdowns without adding growth.
+Leverage controls a position larger than the capital behind it, so every price move lands on that capital multiplied. With 1,000 of own capital at 5× leverage, the position is 5,000, and a 10% fall in its price costs 500, half of the capital. The same 10% rise would have added 500. At 5×, a 20% fall erases the whole capital, and interest and fees on the borrowed part make the result worse still.
 
 Notes from my trading. Not investment advice.
 
-#algotrading #quantitativetrading #riskmanagement #tradingstrategy #trading]]></description><enclosure url="https://jln-capital.github.io/jln-capital-media/notes/023.jpg?v=20261229172205" type="image/jpeg" length="64863"/><media:content url="https://jln-capital.github.io/jln-capital-media/notes/023.jpg?v=20261229172205" medium="image" type="image/jpeg"/></item>
+#algotrading #quantitativetrading #riskmanagement #tradingstrategy #trading]]></description><enclosure url="https://jln-capital.github.io/jln-capital-media/notes/024.jpg?v=20261231172243" type="image/jpeg" length="101200"/><media:content url="https://jln-capital.github.io/jln-capital-media/notes/024.jpg?v=20261231172243" medium="image" type="image/jpeg"/></item>
 </channel></rss>
